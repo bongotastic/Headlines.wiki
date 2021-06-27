@@ -1,3 +1,6 @@
 [[Starstruck]]
-> [[Reputation Decay]]
-> [[Hidden Markov Models]]
+
+***
+
+[[Reputation Decay]]
+[[Hidden Markov Models]]
