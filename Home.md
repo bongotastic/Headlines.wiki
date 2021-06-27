@@ -1,4 +1,4 @@
-#Starstruck mod (Kerbal Space Program/RP-1)
+# Starstruck mod (Kerbal Space Program/RP-1)
 ## High concept
 This mod uses reputation as a mean to attract talent into the KSP roster. It also introduces more elements of storytelling, provide a deeper purpose to hire and retain kerbonauts, and provide a incentive to build up dramatic tension to obtain benefits. 
 
