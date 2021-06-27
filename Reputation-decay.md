@@ -1,2 +1,2 @@
-#Principle
+# Principle
 Reputation decays by one point given a certain probability P, at time interval I. This rate is small, but is affected by how intense the _space craze_ is at any given time, and manipulated by charismatic kerbonauts performing charm campaigns.
