@@ -1,0 +1,1 @@
+This mod is a learnign project, nowhere near usable, and explicitly designed to complement the excellent KSP overhaul Realistic Progression 1 (<https://github.com/KSP-RO/RP-0/wiki>)
