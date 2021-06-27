@@ -1,1 +1,2 @@
 [[Starstruck]]
+  [[Reputation Decay]]
