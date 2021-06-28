@@ -1,0 +1,1 @@
+* **Public** : Everyone not part of the space program who is the substrate for reputation. This includes, the press, industry, the general public and governments. 
