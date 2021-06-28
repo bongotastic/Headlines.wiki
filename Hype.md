@@ -1,2 +1,2 @@
 # Principle
-Hype is the promise that a program makes to the public or government of upcoming reputation reward. The quantity of hype is a wager of reputation
+Hype is the promise that a program makes to the public or government of upcoming reputation reward. The quantity of hype is a wager of reputation. Hype is the upper bound of reputation that can be gained. Excess reputation is converted to hype. Therefore, a successful program not running a charm campaign can build up reputation purely on the account of successive achievements.  
