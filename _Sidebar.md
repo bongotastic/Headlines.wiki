@@ -1,4 +1,4 @@
-[[Starstruck Home]]
+[[Home]]
 
 * [[Reputation Decay]]
 * [[Hidden Markov Models]]
