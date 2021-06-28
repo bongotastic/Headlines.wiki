@@ -2,4 +2,5 @@
 * [[Concepts]]
   * [[Hype]]
 * [[Reputation Decay]]
+* [[Kerbals]]
 * [[Hidden Markov Models]]
