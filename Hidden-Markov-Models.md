@@ -1,1 +1,2 @@
-stub.
+# The Gist
+A HMM is a random process that emits events when triggered *and* also encodes the probability of a transition to another HMM. An observer cannot tell which isthe HMM in effect, hence its _hidden_ nature. In statistical modeling, HMM are used to reconstruct the sequence of hidden states based on the sequence of observation (emissions). In this mod, however, there is no need to infer hidden state and they are used as a simulation tool. 
