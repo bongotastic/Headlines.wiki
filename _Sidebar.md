@@ -1,5 +1,5 @@
 [[Home]]
-* Concepts
+* [[Concepts]]
   * [[Hype]]
 * [[Reputation Decay]]
 * [[Hidden Markov Models]]
