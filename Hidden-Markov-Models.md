@@ -5,4 +5,4 @@ A HMM is a random process that emits events when triggered *and* also encodes th
 Balancing is done using matrices as typically done to find steady state probabilities of a state in a HMM (See HMM balancing .maple file). From the steady state probabilities, the expected balance of emission is computed and projected over 10 years of random walk. 
 
 ## space_craze
-Currently balanced to be neutral for `attention_span` with and 10% of one increment of loss over 10 years. This property should always be balanced and the base period time should be used to refine instead. As for `hype`, the odds are against the players with an expected 5 increment loss over ten years. This makes sense since a program not accomplishing anything for long while should become underrated. 
+Currently balanced to be neutral for `attention_span` with and 10% of one increment of loss over 10 years. This property should always be balanced and the base period time should be used to refine instead. As for `hype`, the odds are against the players with an expected 5 increment loss over ten years. This makes sense since a program not accomplishing anything for long while deserves to be underrated. 
