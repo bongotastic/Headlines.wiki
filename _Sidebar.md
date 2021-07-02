@@ -3,5 +3,6 @@
   * [[Hype]]
 * [[Reputation Decay]]
 * [[Kerbals]]
+  * [[Kerbal Duties]]
   * [[Skill System]]
 * [[Hidden Markov Models]]
