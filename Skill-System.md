@@ -6,4 +6,4 @@
 |JUNIOR   | Capable to make a difference almost 1/2 the time.  |
 |COMPETENT| More consistent than JUNIOR.  |
 |EXCELLENT| Consistent delivery on leadership tasks.  |
-|LEGENDARY| The public assume that this individual _is_ your research program.  |
+|LEGENDARY| Your program is almost a side-show to this verbal.  |
