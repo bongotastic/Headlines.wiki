@@ -6,7 +6,7 @@ Kerbals on the payroll provide benefits (and sometimes limitations) to the space
 Kerbals of `courage` have high profiles, while the public gets enamoured the most with either the one with the most or the least `stupidity`. The `experience` of a kerbals is very relevant to their profile. _Implication: kernels needs to get as much experience as possible to benefit the KSC maximally_. Finally, training can come into play to further raise the profile of a crew member. The profile of a kerbal is used to resolve the completion of [[Kerbal Duties]]. 
 
 # Productivity
-The productivity of a herbal is modelled with a three state system: slump, productive, inspired. These state balance the probability of the following few outcomes: 
+The productivity of a herbal is modelled with a three state system: `slump`, `productive`, `inspired`. These state balance the probability of the following few outcomes: 
 
 * **Impact**: They do their job, and if skilled and lucky, make a difference whether transiently or as a legacy. 
 * **Feud/Reconcile**: Develop antagonistic relationships with other crew members that degrades their ability to have an impact. They may also mend feuds over time.
