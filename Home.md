@@ -1,4 +1,4 @@
-# Startruck mod's wiki
+# Headlines wiki
 ## High concept
 This mod uses reputation as a mean to attract talents into the KSP roster. It also introduces more elements of storytelling, provide a deeper purpose to hire and retain kerbonauts, and provide a incentive to build up dramatic tension to obtain benefits. 
 
