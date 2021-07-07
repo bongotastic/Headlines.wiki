@@ -12,4 +12,4 @@ The productivity of a kerbal is modelled with a three state system: `slump`, `pr
 * **Feud/Reconcile**: Develop antagonistic relationships with other crew members that degrades their ability to have an impact. They may also mend feuds over time.
 * **Synergies**: Develop inspired working relationships with other crew members, or under other particular circumstances.
 * **Accidents**: Yeah, that happens and even more so with the stupid ones. 
-* **Reconsider**: Especially fast-rising kernels, or kernels in declining programs will reconsider their employments. 
+* **Reconsider**: Especially fast-rising kerbals, or kerbals in declining programs will reconsider their employments. 
