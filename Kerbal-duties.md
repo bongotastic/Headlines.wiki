@@ -1,6 +1,6 @@
 # Tasks
 ## Pilots
-Pilots are used as public figures for the space program. They are mainly responsible to drum up public interest (or hype) so that the program's achievement are recognized. Without charm campaigns, a program's reputation is balanced to grow at nearly 1/2 of the rate expected without StarStruck, maybe even slower. 
+Pilots are used as public figures for the space program. They are mainly responsible to drum up public interest (or hype) so that the program's achievement are recognized. Without charm campaigns, a program's reputation is balanced to grow at nearly 1/2 of the rate expected without _Headlines_, maybe even slower. 
 
 * **Media Blitz**: Be seen to explain why the coming achievements are a big deal and everyone should care. 
 * **Media training**: Attempt to increase Media Blitz effectiveness in the future. 
