@@ -6,5 +6,11 @@ Hype is the promise of future reputation gains. Periodically, the public adjusts
 
 # Qualitative Reputation levels
 
-|---|---|
+
 |Level | Reputation |
+|---|---|
+| 0-100 | Underdog |
+| 101-200 | Renowned |
+| 201-400 | Leader |
+| 401-600 | Excellent |
+| 601+ | Legendary |
