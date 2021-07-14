@@ -4,6 +4,8 @@ This mod uses reputation as a mean to attract talents into the KSP roster. It al
 
 ![https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/](https://images.indianexpress.com/2017/02/isro4.jpg)
 
+Photo: [ISRO satellite launch: Proud moment for India, 104 satellites placed in orbit](https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/)
+
 The mod aims to enrich the story while self-managing as much as possible. Players can, if their choose, override the process and try to get kerbals do do certain things. 
 
 ## Gameplay
