@@ -19,6 +19,7 @@ Good gameplay involves hiring, firing, and trying hard to get kerbals to do what
   * Kerbals gain profile with flight experience. Get your crew into flights ASAP. 
   * Kerbals engaging into feuds are degrading broadly the performance of your crew. Consider letting them go. 
   * A collaboration is equivalent to a level of training for both kerbals.
+  * kerbals that are much more effective than the average of their peers are more likely to leave your program.
 * Reputation and Hype
   * Contracts reputation gain for completion are capped at the level of hype. Green contracts in the UI will be fully rewarded at the current level of hype.
   * Hype degrades faster than real reputation over time when hype is a significant fraction of the actual reputation.
