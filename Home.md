@@ -20,8 +20,8 @@ Good gameplay involves hiring, firing, and trying hard to get kerbals to do what
   * Kerbals engaging into feuds are degrading broadly the performance of your crew. Consider letting them go. 
   * A collaboration is equivalent to a level of training for both kerbals.
 * Reputation and Hype
-  * Contracts reputation gain for completion are capped at the level of hype. Green contracts in the UI are fully rewarded.
-  * Hype degrades faster than real reputation over time. 
+  * Contracts reputation gain for completion are capped at the level of hype. Green contracts in the UI will be fully rewarded at the current level of hype.
+  * Hype degrades faster than real reputation over time when hype is a significant fraction of the actual reputation.
   * The reputation gained from a contract over the level of hype is converted to hype.
   * Media Blitzes boost hype in preparation for your next achievement. 
   * Pilots are much better than other kerbals for media blitzes. 
