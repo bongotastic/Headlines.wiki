@@ -1,6 +1,5 @@
 [[Home]]
 * [[Concepts]]
-  * [[Hype]]
 * [[Reputation Decay]]
 * [[Kerbals]]
   * [[Kerbal Duties]]
