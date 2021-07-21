@@ -7,10 +7,10 @@ Hype is the promise of future reputation gains. Periodically, the public adjusts
 # Qualitative Reputation levels
 
 
-|Level | Reputation |
-|---|---|
-| 0-100 | Underdog |
-| 101-200 | Renowned |
-| 201-400 | Leader |
-| 401-600 | Excellent |
-| 601+ | Legendary |
+|Level | Reputation | Kerbals content |
+|---|---|---|
+| 0-100 | Underdog | Naive - |
+| 101-200 | Renowned | junior - |
+| 201-400 | Leader | competent | 
+| 401-600 | Excellent | excellent | 
+| 601+ | Legendary | legendary |
