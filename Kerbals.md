@@ -1,11 +1,10 @@
-`not implemented yet`
-
 Kerbals on the payroll provide benefits (and sometimes limitations) to the space program. These benefits are driven by the [[Skill System]].
 
 # Profile
 Kerbals of `courage` have high profiles, while the public gets enamoured the most with either the one with the most or the least `stupidity`. The `experience` of a kerbals is very relevant to their profile. _Implication: kerbals needs to get as much experience as possible to benefit the KSC maximally_. Finally, training can come into play to further raise the profile of a crew member. The profile of a kerbal is used to resolve the completion of [[Kerbal Duties]]. 
 
-# Attributes `in dev`
+# Attributes 
+`in dev`
 * genial -- Likelier to form collaborations and reconcile from feuds.
 * stubborn -- Likelier to resent being ordered to do something else than what they are choosing to do. 
 * leader -- Likelier to be a mentor, or impact the VAB/R&D. 
