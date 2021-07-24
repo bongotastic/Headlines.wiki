@@ -1,5 +1,6 @@
 [[Home]]
 * [[Concepts]]
+* [[Gameplay]]
 * [[Reputation Decay]]
 * [[Kerbals]]
   * [[Kerbal Duties]]
