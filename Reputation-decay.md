@@ -9,8 +9,8 @@ Hype is the promise of future reputation gains. Periodically, the public adjusts
 
 |Level | Reputation | Applicants competency |
 |---|---|---|
-| 0-100 | Underdog | naive |
-| 101-200 | Renowned | junior |
-| 201-400 | Leader | competent | 
-| 401-600 | Excellent | excellent | 
+| 0-49 | Underdog | naive |
+| 50-150 | Renowned | junior |
+| 151-350 | Leader | competent | 
+| 351-600 | Excellent | excellent | 
 | 601+ | Legendary | legendary |
