@@ -8,7 +8,7 @@ By definition, playing a game is making decision in the face of probabilities. *
   * MAXIMIZE reputation to ensure that the applicant pool is aligned with your existing staff.
 * Managing crew members
   * REASSIGN untrained crew to other specialties. 
-  * FLY your crew to increase their profiles.
+  * FLY your crew to increase their profiles. Each crewed flight also gets free reputation and hype equal to the sum of the effectiveness of all crew onboard.
   * MONITOR high profile crew for discontent if they are much more effective than their peers.
   * AVOID operational death as they will throw off the program, and maybe lose crew members to resignation.
 * Firing crew members
