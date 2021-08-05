@@ -11,6 +11,7 @@ By definition, playing a game is making decision in the face of probabilities. *
   * FLY your crew to increase their profiles. Each crewed flight also gets free reputation and hype equal to the sum of the effectiveness of all crew onboard.
   * MONITOR high profile crew for discontent if they are much more effective than their peers.
   * AVOID operational death as they will throw off the program, and maybe lose crew members to resignation.
+  * AVOID putting inept crew members in charge of anything. They are dangerous. Send them on forced study leave instead.
 * Firing crew members
   * FIRE crew members engaged in multiple feuds.
 * Reputation and Hype
@@ -18,5 +19,5 @@ By definition, playing a game is making decision in the face of probabilities. *
   * INVITE the press if you believe that your reputation gains in the next 48h will exceed your hype. If you fail, however, your actual reputation will be affected and your hype zeroed.
   * HIRE charming pilots to optimize media blitzes. 
   * Degradation over time
-    * USE your hype when it is high as it will degrade fast if it over-value your program. 
+    * USE your hype when it is high as it will degrade fast if it over-values your program. 
     * LEVERAGE spikes in the space craze when possible. 
