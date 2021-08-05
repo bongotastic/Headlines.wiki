@@ -13,7 +13,7 @@ By definition, playing a game is making decision in the face of probabilities. *
   * AVOID operational death as they will throw off the program, and maybe lose crew members to resignation.
   * AVOID putting inept crew members in charge of anything. They are dangerous. Send them on forced study leave instead.
 * Firing crew members
-  * FIRE crew members engaged in multiple feuds.
+  * FIRE crew members engaged in multiple feuds (or wait it out).
 * Reputation and Hype
   * MAXIMIZE hype to build reputation with media blitzes.
   * INVITE the press if you believe that your reputation gains in the next 48h will exceed your hype. If you fail, however, your actual reputation will be affected and your hype zeroed.
