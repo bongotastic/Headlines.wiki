@@ -1,4 +1,4 @@
-By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew decision and even using a a hidden state random process: if you are a _quicksaver_ because you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence every now and then.
+By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew decision using a hidden state random process: if you are a _quicksaver_ because you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence of the hidden processes every now and then.
 
 ## Player decisions
 * Hiring crew members `in dev`
@@ -12,6 +12,7 @@ By definition, playing a game is making decision in the face of probabilities. *
   * MONITOR high profile crew for discontent if they are much more effective than their peers.
   * AVOID operational death as they will throw off the program, and maybe lose crew members to resignation.
   * AVOID putting inept crew members in charge of anything. They are dangerous. Send them on forced study leave instead.
+  * TASK high profile crew as mentors before they consider quitting if everyone else is much less competent.
 * Firing crew members
   * FIRE crew members engaged in multiple feuds (or wait it out).
 * Reputation and Hype
