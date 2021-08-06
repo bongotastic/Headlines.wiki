@@ -10,6 +10,7 @@ Kerbals of `courage` have high profiles, while the public gets enamoured the mos
 * leader -- Likelier to be a mentor, or impact the VAB/R&D. 
 * charming -- Likelier to build hype. 
 * scrapper -- Prone to feuds.
+* bland -- Aren't photogenic when it comes to media blitzs, but otherwise respected.
 
 # Productivity
 The productivity of a kerbal is modelled with a three state system: `slump`, `productive`, `inspired`. These state balance the probability of the following few outcomes: 
