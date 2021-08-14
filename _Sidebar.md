@@ -5,6 +5,7 @@
   * [[Feed]]
   * [[Personnel]]
   * [[Recruit]]
+  * [[GM]]
 * [[Gameplay]]
 * [[Deaths]]
 * [[Reputation Decay]]
