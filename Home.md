@@ -11,5 +11,5 @@ The mod aims to enrich the story while self-managing as much as possible. Player
 ## Gameplay
 Programs are subject to a number of random processes modeled as Hidden Markov Models (HMM), hiring and managing kerbals in their planetside activities provides substantial benefits as high reputation attract more potent talents. Pilots are focusing on the charm campaign, scientists use their leadership for R&D benefits, engineers are involved in manufacturing and assembly of VAB vehicles. 
 
-Good gameplay involves hiring, firing, and trying hard to get kerbals to do what you'd like. For the storytellers/role players, it enriches the story and sends it into unpredictable routes from career to career. For the optimizers, it earns player benefits in the space race. By design, neutral gameplay (just letting things go without managing) should keep the play balance in line with RP-1 unless someone progresses *very* slowly. 
+Good [[gameplay]] involves hiring, firing, and trying hard to get kerbals to do what you'd like. For the storytellers/role players, it enriches the story and sends it into unpredictable routes from career to career. For the optimizers, it earns player benefits in the space race. By design, neutral gameplay (just letting things go without managing) should keep the play balance in line with RP-1 unless someone progresses *very* slowly. 
 
