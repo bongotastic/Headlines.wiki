@@ -3,6 +3,8 @@
 * Interface
   * [[Program]]
   * [[Feed]]
+  * [[Personnel]]
+  * [[Recruit]]
 * [[Gameplay]]
 * [[Deaths]]
 * [[Reputation Decay]]
