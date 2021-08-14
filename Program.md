@@ -7,7 +7,7 @@
 6. **Score** is purely informational. It is the area under the KSP reputation curve expressed in reputation X time in years. 
 
 ## Contracts 
-This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, it will build the hype for future achievements._
+This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, unused reputation converts to hype for future achievements._
 
 ## Media relation
 Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
