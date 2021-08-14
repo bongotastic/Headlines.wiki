@@ -1,7 +1,7 @@
 [[Home]]
 * [[Concepts]]
 * Interface
-  * [[Program Dashboard]]
+  * [[Program]]
   * [[Feed]]
 * [[Gameplay]]
 * [[Deaths]]
