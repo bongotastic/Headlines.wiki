@@ -1,3 +1,4 @@
+<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/program.png" align= "right">
 ## Dashboard
 1. The Staff assessment is an average of all staff effectiveness. 
 2. **Valuation** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This valuation is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
