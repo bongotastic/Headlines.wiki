@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/526847352565399563/875168014947979294/Screenshot_166.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/feed.png" align= "right">
 The feed provides a history of Headlines events ordered from most recent to oldest. Up to 100 events are kept on the feed. Their persistence depends on their level importance ranging from 3 months (low level notifications) to 1 year (headlines).
 
 There are 4 levels of filtering: 
