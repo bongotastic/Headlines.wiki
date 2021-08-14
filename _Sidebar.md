@@ -1,5 +1,4 @@
 [[Home]]
-* [[Concepts]]
 * Interface
   * [[Program]]
   * [[Feed]]
