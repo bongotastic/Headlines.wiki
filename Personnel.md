@@ -1,0 +1,21 @@
+You may drill down on each of your crew member in this panel. The second row of button show each crew member on your payroll. 
+
+## Profile
+The profile of a crew member is interchangeable with their effectiveness. The box provides a deterministic and qualitative assessment of the effectiveness of the selected crew member. Partial points into charisma converts to a probability to be one point higher each time that effectiveness is used to make a skill check (eg. Effectiveness 2.25 is a 3 25% of the time, a 2 otherwise). 
+
+1. **Net Profile** is the final ability of a crew member. Lowest is 0, highest is 6. Consider all values 2 and less to be next to useless.
+2. **Training** is increased with study leaves and mentoring. 
+3. **discontent** is caused by being forced to perform a task, entering a feud, entering a slump. 
+4. ...
+ 
+Crew members of training level 0 may be retrained to another specialty. When this is the case, you will get two buttons to select a new career track.
+
+## Impact on VAB|R&D
+Engineers and scientists get this section which shows the number of upgrade point equivalent that they are contributing to the KSC. 
+
+1. **Immediate** are points in effect at this time because they are leading a team in the KSC. These points disappear when they change task.
+2. **Lasting** are points due to the assembly of a high-quality team. Lasting impact lasts until a crew member retires, quits, or dies.
+3. **Legacy** are points that reflect infrastructure or processes that will outlast their tenure at the KSC. 
+
+## Activity
+The current activity performed by the selected crew member is selected from the collection of buttons in this section. If you want to reassign, you may click on a different task. This will also be recorded as a coerced task 
