@@ -7,7 +7,9 @@ The profile of a crew member is interchangeable with their effectiveness. The bo
 1. **Net Profile** is the final ability of a crew member. Lowest is 0, highest is 6. Consider all values 2 and less to be next to useless.
 2. **Training** is increased with study leaves and mentoring. 
 3. **discontent** is caused by being forced to perform a task, entering a feud, entering a slump. 
-4. ...
+4. **Charisma** is the natural affinity of a crew member to interact with subordinates and with the press. It is a function of courage, stupidity, and KSP levels.
+5. **Peers** is the impact of collaboration (positive) and feuds (negative) on the profile/effectiveness of a crew member.
+6. **Mood** is the impact of the current productivity state of a crew member. Inspired kerbals are at +1, kerbals in a slump are at -1.
  
 Crew members of training level 0 may be retrained to another specialty. When this is the case, you will get two buttons to select a new career track.
 
