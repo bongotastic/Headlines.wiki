@@ -6,4 +6,4 @@
 |JUNIOR   | Capable to make a difference almost 1/2 the time.  |
 |COMPETENT| More consistent than JUNIOR.  |
 |EXCELLENT| Consistent delivery on leadership tasks.  |
-|LEGENDARY| Your program is almost a side-show to this verbal.  |
+|LEGENDARY| Your program is almost a side-show to this kerbal.  |
