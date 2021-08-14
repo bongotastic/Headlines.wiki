@@ -1,6 +1,7 @@
 [[Home]]
 * [[Concepts]]
-* [[Interface]]
+* Interface
+  * [[Feed]]
 * [[Gameplay]]
 * [[Deaths]]
 * [[Reputation Decay]]
