@@ -1,7 +1,9 @@
 By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew decision using a hidden state random process: if you are a _quicksaver_ because you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence of the hidden processes every now and then.
 
+Your highest profile crew member will shape your career's progression. Although pilots do not contribute KSC acceleration, they help raise reputation more efficiently. This is an investment for later. 
+
 ## Player decisions
-* Hiring crew members `in dev`
+* Hiring crew members
   * OPEN a search when you are looking to add 1+ crew member.
   * SPEND more on the search to draw a better applicant pool.
   * TASK pilots to scouting travels to bring exceptional candidates as applicant. 
