@@ -12,3 +12,4 @@
   * [[Deaths]]
 * [[Reputation Decay]]
 * [[Hidden Markov Models]]
+* [[Future directions]]
