@@ -13,4 +13,4 @@
   * Better at mitigate feuds, promoting collaborations.  
 * Review/adjust reputation rewards for RP1
 * Refine experience and levels to make more sense in RP1
-* Have reputation plotted on the spyware site
+* Have reputation plotted on the analytics site
