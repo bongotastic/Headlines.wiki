@@ -7,7 +7,7 @@
 ## Problem to solve: We need more crew members! 
 * Cheaper recruitment
   * Reduce hiring fees OR
-  * Provide recruitment cashback that can be earned. 
+  * Provide recruitment cashback that can be earned. `v0.3.3-beta`
 
 ## Problem: Make reputation count more than it is as of 0.3:
 * Display more clearly the impact of Pilots on reputation/hype
