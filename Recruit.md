@@ -6,5 +6,5 @@ You may, for the specified amount of funds, open a search. This will bring a mod
 ## Review applicants
 These applicants can be hired at the astronaut complex. The listing allows to review Headlines-specific properties such as profile, specialty and personality quirks. 
 
-## Hiring Vouchers
+## Hiring subsidies
 Every time that a scouting action is successful, a new applicant of high quality appears, and a $40,000 subsidy for hiring appears. You'll still need $50K to hire, but $40K are immediately redeemed. This allows to build larger crew.
