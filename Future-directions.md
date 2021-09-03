@@ -1,5 +1,5 @@
 ## Problem: Media invitation has an exploit to close down (0-time delay for the press to show up), but should emphasize playability rather than realism.
-* Better Media invite
+* Better Media invite `v0.4-beta`
   * stronger effect when called earlier (1-10 days) [circumvent last minute invitation exploit]
     * Attach media invite to vehicle in the VAB's assembly line(s) to avoid micromanagement.
   * All (qualified) crew turn to media_blitz at that time.
