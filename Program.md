@@ -14,7 +14,7 @@ This section shows all active contracts and whether program hype has built up en
 ## Media relation
 Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
 
-Once triggered, the countdown clock to their dismissal is shown. If the reputation gains met the claims, you will have the option of calling a debrief and further benefit from their presence immediately. If you have not met the claims, you may dismiss early instead of waiting for them to leave on their own. Debrief/Dismiss happen either way when the countdown runs out. 
+Once triggered, a campaign is ongoing until the specified "Go Live" time. It is possible to cancel an event and lose much of the hype gained with the campaign, as well as losing a small amount of actual credibility. Cancelling is a better option than going live and failing to reach your stated objective.
 
 ## Impact
 1. **Capital funding** the sum of all funds raised by pilots over this career.
