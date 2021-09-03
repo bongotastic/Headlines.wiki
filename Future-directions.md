@@ -10,7 +10,7 @@
   * Provide recruitment cashback that can be earned. `v0.3.3-beta`
 
 ## Problem: Make reputation count more than it is as of 0.3:
-* Display more clearly the impact of Pilots on reputation/hype
+* Display more clearly the impact of Pilots on reputation/hype `v0.4-beta`
 * Enhance the benefit of going up in reputation.
   * Extra Upgrade point in VAB/R&D to reflect better non-crew staff?
 
