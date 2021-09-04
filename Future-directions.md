@@ -30,6 +30,12 @@ _Problem to solve: Given the player a greater sense of control and progression a
     * Failure causes:
       * -1 on VAB/R&D
       * scrapper => discontent++
+* AI/assistance
+  * Unspent funds notification
+  * Inefficient reputation earnings
+  * Moral problems.
+  * Overly long R&D queue.
+  * Attach contracts/build queue to media event to automate targets and timing.
 
 # Opportunity: Integrating with the RP1 experience
 * Review/adjust reputation rewards for RP1
