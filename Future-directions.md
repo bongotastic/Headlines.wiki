@@ -16,6 +16,7 @@ _Problem to solve: Given the player a greater sense of control and progression a
 * Program Manager position
   * Who: Any crew member of Effectiveness at least as high as KSC difficulty level.
   * default: A generic kerbal of level equal to the KSC difficulty.   
+  * Note: +/- 1 indicate a Max(1,5%) * renown level.
   * Perks:
     * Pilot: -1 R&D, +1 VAB.
     * Scientists: 1 pt in R&D complex
