@@ -33,7 +33,7 @@ _Problem to solve: Given the player a greater sense of control and progression a
 * AI/assistance
   * Unspent funds notification
   * Inefficient reputation earnings
-  * Moral problems.
+  * Morale problems.
   * Overly long R&D queue.
   * Attach contracts/build queue to media event to automate targets and timing.
 
