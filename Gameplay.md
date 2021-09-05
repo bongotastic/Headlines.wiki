@@ -19,7 +19,7 @@ Your highest profile crew member will shape your career's progression. Although 
   * FIRE crew members engaged in multiple feuds (or wait it out).
 * Reputation and Hype
   * MAXIMIZE hype to build reputation with media blitzes.
-  * INVITE the press if you believe that your reputation gains over a period of 48h will exceed your hype at the time of the invitation. If you fail, however, tis wagered hype will come off your credibility. 
+  * INVITE the press if you believe that your reputation gains over a period of 48h will exceed your hype at the time of the invitation. If you fail, however, this wagered hype will come off your credibility. 
     * RUN a long campaign to build hype for large contract. Cost maxes out at 100 days, and the minimum lead time for the press is 24h. 
   * HIRE charming pilots to optimize media blitzes. 
   * Degradation over time
