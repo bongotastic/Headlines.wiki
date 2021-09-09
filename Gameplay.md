@@ -2,6 +2,9 @@ By definition, playing a game is making decision in the face of probabilities. *
 
 Your highest profile crew member will shape your career's progression. Although pilots do not contribute KSC acceleration, they help raise reputation more efficiently. This is an investment for later. 
 
+## New challenge for RP-1
+Making it to 20% reputation is required to get *** contracts. This means that in order to get FO/FSO, you must build up your program to 200 `Credibility`, or KSP reputation. Although not trivial to achieve, it requires reasonable gameplay.
+
 ## Player decisions
 * Hiring crew members
   * OPEN a search when you are looking to add 1+ crew member.
