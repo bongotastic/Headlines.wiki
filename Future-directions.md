@@ -30,6 +30,10 @@ _Problem to solve: Given the player a greater sense of control and progression a
     * Failure causes:
       * -1 on VAB/R&D
       * scrapper => discontent++
+* More sophisticated media events
+  * Attach build items to events to auto-invite.
+  * Attach Contracts to events to auto-set `mediaOpsTarget`
+  * Attach tech nodes to media events to build hype with new tech.
 * AI/assistance
   * Unspent funds notification
   * Inefficient reputation earnings
@@ -41,4 +45,30 @@ _Problem to solve: Given the player a greater sense of control and progression a
 * Review/adjust reputation rewards for RP1
 * Refine experience and levels to make more sense in RP1
 * Have reputation plotted on the analytics site
-* Media/PR focussed contracts for RP1
+* Media/PR focused contracts for RP1
+
+# Better language generation
+Problem: Make micro-stories less repetitive 
+Solution: Using combinatorial expansion and kerbal story arcs.
+* flexible `[cause]` expansion.
+* conditional elements to items.
+* crew member story arcs by storing story elements internally.
+
+# RP-1 context aware crew traits
+Problem: Enhance RP-1 replayability 
+Solution: ...with in-game biases creating a different progression path
+* Passions and peeves
+  * Conditional KSC impact (+ or -) based on what is in the build/R&D queue.
+    * Mild: +/- discontent
+    * Medium: +/- upgrade point equivalent
+    * Severe: Refusal to work, consider quitting.
+  * Pilot: 
+    * Flying Jet vs Rockets.
+  * Scientists:
+    * Data vs R&D
+    * Specific to certain tech node types
+  * Engineer:
+    * Innovator vs workhorse refinement.
+* Location-specific traits
+  * More private vs public launch sites (e.g. Hamaguir vs Cape Canaveral)
+
