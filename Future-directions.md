@@ -53,6 +53,8 @@ Solution: Using combinatorial expansion and kerbal story arcs.
 * flexible `[cause]` expansion.
 * conditional elements to items.
 * crew member story arcs by storing story elements internally.
+* Ability to create or edit stories by the player for storytelling purpose.
+  * Keeping in mind that micro-stories are deleted based on their level of importance.
 
 # RP-1 context aware crew traits
 Problem: Enhance RP-1 replayability 
