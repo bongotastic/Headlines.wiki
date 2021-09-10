@@ -50,7 +50,7 @@ _Problem to solve: Given the player a greater sense of control and progression a
 # Better language generation
 Problem: Make micro-stories less repetitive 
 Solution: Using combinatorial expansion and kerbal story arcs.
-* flexible `[cause]` expansion.
+* flexible `[cause]` expansion. `v0.4.7-beta`
 * conditional elements to items.
 * crew member story arcs by storing story elements internally.
 * Ability to create or edit stories by the player for storytelling purpose.
