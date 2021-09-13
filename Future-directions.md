@@ -12,7 +12,9 @@ _Problem to solve: Given the player a greater sense of control and progression a
     * Capacity building: Mentorship, study leaves, reconciliation, moral building. 
       * Pilots are biased to scout, and fundraise.
       * Engineers and Scientist are less likely to be accelerating KSC (and thus do anything else).
-  * "Told what to do" only available when one crew member is _in control_.
+    * Implementation
+      * `ProgramPriority.REPUTATION`, `ProgramPriority.PRODUCTION`, `ProgramPriority.CAPACITY`
+      * HiddenModel `FilterReputation`, `FilterProduction` and `FilterCapacity`
 * Program Manager position
   * Who: Any crew member of Effectiveness at least as high as KSC difficulty level.
   * default: A generic kerbal of level equal to the KSC difficulty.   
@@ -27,9 +29,11 @@ _Problem to solve: Given the player a greater sense of control and progression a
       * priority setting
       * inspiring => contentment increment
       * genial => collaborations
+      * `HiddenModel.FilterInControl()`
     * Failure causes:
       * -1 on VAB/R&D
       * scrapper => discontent++
+      * `HiddenModel.FilterUnControlled()`
 * More sophisticated media events
   * Attach build items to events to auto-invite.
   * Attach Contracts to events to auto-set `mediaOpsTarget`
