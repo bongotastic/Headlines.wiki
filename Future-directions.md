@@ -34,16 +34,21 @@ _Problem to solve: Given the player a greater sense of control and progression a
       * -1 on VAB/R&D
       * scrapper => discontent++
       * `HiddenModel.FilterUnControlled()`
-* More sophisticated media events
-  * Attach build items to events to auto-invite.
-  * Attach Contracts to events to auto-set `mediaOpsTarget`
-  * Attach tech nodes to media events to build hype with new tech.
 * AI/assistance
   * Unspent funds notification
   * Inefficient reputation earnings
   * Morale problems.
   * Overly long R&D queue.
   * Attach contracts/build queue to media event to automate targets and timing.
+
+# Better media events
+Problem: Lower gambling/excitement in mid game onward.
+* Treat `LOW PROFILE` as stealth operation mode by default.
+
+* Less micromanagement for media events
+  * Attach build items to events to auto-invite.
+  * Attach Contracts to events to auto-set `mediaOpsTarget`
+  * Attach tech nodes to media events to build hype with new tech.
 
 # Opportunity: Integrating with the RP1 experience
 * Review/adjust reputation rewards for RP1
