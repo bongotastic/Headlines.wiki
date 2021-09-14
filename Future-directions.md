@@ -44,7 +44,7 @@ _Problem to solve: Given the player a greater sense of control and progression a
 # Better media events
 Problem: Lower gambling/excitement in mid game onward.
 * Treat `LOW PROFILE` as stealth operation mode by default.
-  * media_blitz state used only to prevent decay.
+  * media_blitz state used only to prevent decay if program is in control. 
   * Reputation gains are stored as News items to release. 
   * Tech node completion generate hype.
 * Less micromanagement for `CAMPAIGN` and `LIVE` mode:
@@ -52,7 +52,7 @@ Problem: Lower gambling/excitement in mid game onward.
     * Estimate Time of completion + rollout
   * Attach Contract(s) to events to auto-set `mediaOpsTarget` independently of hype.
 * Eliminate End times for LIVE events
-  * Incentivize for them to be short.
+  * Incentivize  to be short.
 * Set media invitation as A KAC item so it will kill warp. 
 
 # Opportunity: Integrating with the RP1 experience
