@@ -44,11 +44,16 @@ _Problem to solve: Given the player a greater sense of control and progression a
 # Better media events
 Problem: Lower gambling/excitement in mid game onward.
 * Treat `LOW PROFILE` as stealth operation mode by default.
-
-* Less micromanagement for media events
-  * Attach build items to events to auto-invite.
-  * Attach Contracts to events to auto-set `mediaOpsTarget`
-  * Attach tech nodes to media events to build hype with new tech.
+  * media_blitz state used only to prevent decay.
+  * Reputation gains are stored as News items to release. 
+  * Tech node completion generate hype.
+* Less micromanagement for `CAMPAIGN` and `LIVE` mode:
+  * Attach build items to events to adjust media event automatically.
+    * Estimate Time of completion + rollout
+  * Attach Contract(s) to events to auto-set `mediaOpsTarget` independently of hype.
+* Eliminate End times for LIVE events
+  * Incentivize for them to be short.
+* Set media invitation as A KAC item so it will kill warp. 
 
 # Opportunity: Integrating with the RP1 experience
 * Review/adjust reputation rewards for RP1
@@ -56,14 +61,6 @@ Problem: Lower gambling/excitement in mid game onward.
 * Have reputation plotted on the analytics site
 * Media/PR focused contracts for RP1
 
-# Better language generation
-Problem: Make micro-stories less repetitive 
-Solution: Using combinatorial expansion and kerbal story arcs.
-* flexible `[cause]` expansion. `v0.4.7-beta`
-* conditional elements to items.
-* crew member story arcs by storing story elements internally.
-* Ability to create or edit stories by the player for storytelling purpose.
-  * Keeping in mind that micro-stories are deleted based on their level of importance.
 
 # RP-1 context aware crew traits
 Problem: Enhance RP-1 replayability 
