@@ -1,11 +1,11 @@
 [[Home]]
+* [[Gameplay]]
 * Interface
   * [[Program]]
   * [[Feed]]
   * [[Personnel]]
   * [[Recruit]]
   * [[GM]]
-* [[Gameplay]]
 * [[Kerbals]]
   * [[Kerbal Duties]]
   * [[Skill System]]
