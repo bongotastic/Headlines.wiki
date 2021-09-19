@@ -1,6 +1,10 @@
 # Headlines wiki
 Video introduction: https://youtu.be/GQd-J_sdOq8
 
+## Disclaimers
+1. Balance can only be refined with play. This mod needs your feedback.
+2. This mod may make things easier, or a lot harder. It is not fair. Life is not fair.
+
 ## High concept
 This mod uses reputation as a mean to attract talents into the KSP roster. It also introduces more elements of storytelling, provide a deeper purpose to hire and retain kerbonauts, and provide a incentive to build up dramatic tension to obtain benefits. In Headlines, earning reputation depends on your management of program hype. Pilots are used as spokespersons: each crew member like likely doing more for your program on the KSC ground than while flying.
 
