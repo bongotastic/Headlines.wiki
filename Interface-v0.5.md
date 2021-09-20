@@ -22,53 +22,7 @@ This is not valid documentation at this time, just a working doc.
 
 If there are visiting scholars in residence, this section will show their number and the % contribution to new science data gains. 
 
-# Media
 
-## Low profile 
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.lowprofile.png" align= "right">
-By default, your program is in `low profile` mode. This means that any achievements are done quietly and you control the timing of their releases. Your crew is less likely to be on media blitzes. You may select some of your accepted contract for the next media campaign leading to a live event. You get to choose the length of the campaign in this panel. 
-
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-
-## Media Event
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.campaign.png" align= "right">
-When triggered, all reputation gains are converted to hype. The higher the hype is when the live event begins, the higher the earnings particular if you plan to break many smaller records and one larger one. Media blitzes are much more likely in an attempt to have the highest possible hype for your event.
-
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.pledged.png" align= "right">
-
-Once triggered, you can no longer back out of a particular contract, but you may cancel the event at a small cost in reputation. You may zoom rapidly to the end of the campaign since there is a KAC alarm setup for you automatically.
-
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.secret.png" align= "right">
-
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
 
 ## Contract
 This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, unused reputation converts to hype for future achievements._
