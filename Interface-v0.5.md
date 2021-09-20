@@ -29,13 +29,11 @@ If there are visiting scholars in residence, this section will show their number
 By default, your program is in `low profile` mode. This means that any achievements are done quietly and you control the timing of their releases. Your crew is less likely to be on media blitzes. You may select some of your accepted contract for the next media campaign leading to a live event. You get to choose the length of the campaign in this panel. 
 
 
-
-
-
 ## Media Event
-Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.campaign.png" align= "right">
+When triggered, all reputation gains are converted to hype. The higher the hype is when the live event begins, the higher the earnings particular if you plan to break many smaller records and one larger one. Media blitzes are much more likely in an attempt to have the highest possible hype for your event.
 
-Once triggered, a campaign is ongoing until the specified "Go Live" time. It is possible to cancel an event and lose much of the hype gained with the campaign, as well as losing a small amount of actual credibility. Cancelling is a better option than going live and failing to reach your stated objective.
+Once triggered, you can no longer back out of a particular contract, but you may cancel the event at a small cost in reputation. You may zoom rapidly to the end of the campaign since there is a KAC alarm setup for you automatically.
 
 ## Contract
 This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, unused reputation converts to hype for future achievements._
