@@ -2,7 +2,7 @@
 * [[Gameplay]]
 * Interface
   * [[Program]]
-  * Media
+  * [[Media]]
   * [[Feed]]
   * [[Personnel]]
   * [[Recruit]]
