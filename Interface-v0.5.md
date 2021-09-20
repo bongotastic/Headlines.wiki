@@ -2,13 +2,18 @@ This is not valid documentation at this time, just a working doc.
 
 # Program
 ## Program Dashboard
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/program.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager//documentation/wiki/program.png" align= "right">
 
 1. The Staff assessment is an average of all staff effectiveness. 
 2. **Valuation** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This valuation is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
 3. **Overvaluation**: The proportion of the program valuation that is hype. Hype is more volatile than reputation in proportion to overvaluation. _Intuition: a program that is mostly hype can fall quickly to lesser prestige._
 4. **Peak** compares the current level of valuation with respect the highest valuation achieved in a career. This is useful to see how decay affects the program.
 5. **Space craze** can be of one of three level: low, nominal, high. At high, decay is accelerated but hype builds naturally. At low, reputation decay is slower, but hype tends to decay as well. Nominally, one should expect high-reputation program to lose 1/2 of their reputation after one year of inactivity. 
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
 
 ## Program Manager
 
@@ -33,13 +38,17 @@ By default, your program is in `low profile` mode. This means that any achieveme
 <img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.campaign.png" align= "right">
 When triggered, all reputation gains are converted to hype. The higher the hype is when the live event begins, the higher the earnings particular if you plan to break many smaller records and one larger one. Media blitzes are much more likely in an attempt to have the highest possible hype for your event.
 
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.pledged.png" align= "right">
+
 Once triggered, you can no longer back out of a particular contract, but you may cancel the event at a small cost in reputation. You may zoom rapidly to the end of the campaign since there is a KAC alarm setup for you automatically.
+
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.secret.png" align= "right">
 
 ## Contract
 This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, unused reputation converts to hype for future achievements._
 
 # Feed
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/feed.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/feed.png" align= "right">
 The feed provides a history of Headlines events ordered from most recent to oldest. Up to 100 events are kept on the feed. Their persistence depends on their level importance ranging from 3 months (low level notifications) to 1 year (headlines).
 
 There are 4 levels of filtering: 
@@ -49,7 +58,7 @@ There are 4 levels of filtering:
 * Headlines - News items that would make national/international stories in the mainstream media.
 
 # Personnel
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/personnel.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/personnel.png" align= "right">
 You may drill down on each of your crew member in this panel. The second row of button show each crew member on your payroll. 
 
 ## Profile
@@ -78,7 +87,7 @@ The current activity performed by the selected crew member is selected from the 
 
 
 # Recruit
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/recruit.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/recruit.png" align= "right">
 
 ## Hiring subsidies
 Every time that a scouting action is successful, a new applicant of high quality appears, and a $40,000 subsidy for hiring appears. You'll still need $50K to hire, but $40K are immediately redeemed. This allows to build larger crew.
@@ -95,7 +104,7 @@ These applicants can be hired at the astronaut complex. The listing allows to re
 ## Notification filters
 
 # Story
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/gm.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/story.png" align= "right">
 ## Voluntary story elements
 
 ## Debug features
