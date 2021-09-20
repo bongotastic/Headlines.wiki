@@ -26,7 +26,7 @@ If there are visiting scholars in residence, this section will show their number
 
 ## Low profile 
 <img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.lowprofile.png" align= "right">
-
+By default, your program is in `low profile` mode. This means that any achievements are done quietly and you control the timing of their releases. Your crew is less likely to be on media blitzes. You may select some of your accepted contract for the next media campaign leading to a live event. You get to choose the length of the campaign in this panel. 
 
 ## Media Event
 Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
