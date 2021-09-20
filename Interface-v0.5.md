@@ -9,7 +9,9 @@
 5. **Space craze** can be of one of three level: low, nominal, high. At high, decay is accelerated but hype builds naturally. At low, reputation decay is slower, but hype tends to decay as well. Nominally, one should expect high-reputation program to lose 1/2 of their reputation after one year of inactivity. 
 
 ## Program Manager
+
 ## Priorities
+
 ## Impact
 1. **Capital funding** the sum of all funds raised by pilots over this career.
 2. **Science Data** the proportion of all earned science provided as bonus by visiting scholars. 
@@ -19,6 +21,7 @@
 If there are visiting scholars in residence, this section will show their number and the % contribution to new science data gains. 
 
 # Media
+
 ## Media Event
 Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
 
@@ -59,6 +62,7 @@ Engineers and scientists get this section which shows the number of upgrade poin
 3. **Legacy** are points that reflect infrastructure or processes that will outlast their tenure at the KSC. 
 
 ## Relationships
+
 ## Activity
 The current activity performed by the selected crew member is selected from the collection of buttons in this section. If you want to reassign, you may click on a different task. This will also be recorded as a coerced task 
 
@@ -85,6 +89,7 @@ These applicants can be hired at the astronaut complex. The listing allows to re
 # Story
 <img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/gm.png" align= "right">
 ## Voluntary story elements
+
 ## Debug features
 This section is for development work and will likely NOT be part of a production release. The cheat buttons are changing frequently and do not need to be documented unless needed for beta testing. 
 
