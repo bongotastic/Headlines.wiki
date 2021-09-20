@@ -24,6 +24,10 @@ If there are visiting scholars in residence, this section will show their number
 
 # Media
 
+## Low profile 
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/media.lowprofile.png" align= "right">
+
+
 ## Media Event
 Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
 
