@@ -1,6 +1,6 @@
 # Program
 ## Program Dashboard
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager//documentation/wiki/program.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/program.png" align= "right">
 
 1. The Staff assessment is an average of all staff effectiveness. 
 2. **Credibility** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This credibility is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
