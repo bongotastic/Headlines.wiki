@@ -14,4 +14,3 @@
 * [[Reputation Decay]]
 * [[Hidden Markov Models]]
 * [[Future directions]]
-  * Draft [[Interface v0.5]]
