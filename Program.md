@@ -13,7 +13,15 @@ The program manager may either be a staffer present at the start of a career, or
 
 Engineers tend to favour the VAB, Scientists do likewise for the R&D complex. Pilot have a greater effect on the VAB than engineers, but at the expense to R&D. Inspiring PM are ideal, scrappers are problematic. 
 
+The first two launch for a PM are at a disadvantage. Finally, the 8th launch marks the moment where a PM is consider veteran. 
+
 ## Priorities
+A PM attempted to keep your program under nominal control. When this is the case, they apply their modifiers, and attempt to balance production in the KSC. You may provide 4 possible guidance to the PM:
+
+1. *Balanced*: Let everyone do what they do best.
+2. *Reputation*: Emphasis put on reputation building at the expense of assembly and RnD. 
+3. *Production*: All hands on deck in the VAB and the R&D complex. 
+4. *Growth*: Focus is on improving the KSC and its crew.
 
 ## Impact
 1. **Capital funding** the sum of all funds raised by pilots over this career.
