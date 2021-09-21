@@ -6,7 +6,6 @@
   * [[Feed]]
   * [[Personnel]]
   * [[Recruit]]
-  * [[GM]]
   * [[Story]]
 * [[Kerbals]]
   * [[Kerbal Duties]]
