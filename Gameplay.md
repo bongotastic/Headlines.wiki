@@ -26,6 +26,7 @@ Making it to 20% reputation is required to get *** contracts. This means that in
   * FIRE crew members engaged in multiple feuds (or wait it out).
 * Reputation and Hype
   * MAXIMIZE hype to build reputation with media blitzes.
+  * LAUNCH in broad daylight when possible as hype fluctuates with KSC's local time.
   * INVITE the press if you believe that will be able to complete a contract in your next launch. If you fail, however, this wagered hype will come off your credibility.
   * RUN media campaign to build hype for free to maximize reputation earnings during live events. Cost maxes out at 100 days, and the minimum lead time for the press is 24h.
   * HIRE charming pilots to optimize media blitzes. 
