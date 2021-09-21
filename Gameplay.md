@@ -1,4 +1,8 @@
-By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew decision using a hidden state random process: if you are a _quicksaver_ because you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence of the hidden processes every now and then.
+By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew and program manager decisions using hidden state random processes: if you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence of the hidden processes every now and then.
+
+Above and beyond: 
+1. Give yourself margins as research and assembly rate fluctuate more and timing of media events matters.
+2. Accept that real life programs are often deal an unfair hand, and so will you if you play with this mod. Sometimes, the unfairness is definitely in your favour, however.
 
 Your highest profile crew member will shape your career's progression. Although pilots do not contribute KSC acceleration, they help raise reputation more efficiently. This is an investment for later. 
 
