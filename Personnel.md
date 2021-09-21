@@ -1,4 +1,4 @@
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/personnel.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/personnel.png" align= "right">
 You may drill down on each of your crew member in this panel. The second row of button show each crew member on your payroll. 
 
 ## Profile
