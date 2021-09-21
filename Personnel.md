@@ -6,12 +6,13 @@ The profile of a crew member is interchangeable with their effectiveness. The bo
 
 1. **Net Profile** is the final ability of a crew member. Lowest is 0, highest is 6. Consider all values 2 and less to be next to useless.
 2. **Training** is increased with study leaves and mentoring. 
-3. **discontent** is caused by being forced to perform a task, entering a feud, entering a slump. 
-4. **Charisma** is the natural affinity of a crew member to interact with subordinates and with the press. It is a function of courage, stupidity, and KSP levels.
-5. **Peers** is the impact of collaboration (positive) and feuds (negative) on the profile/effectiveness of a crew member.
-6. **Mood** is the impact of the current productivity state of a crew member. Inspired kerbals are at +1, kerbals in a slump are at -1.
+3. **Experience** KSP experience points
+4. **discontent** is caused by being forced to perform a task, entering a feud, entering a slump. 
+5. **Charisma** is the natural affinity of a crew member to interact with subordinates and with the press. It is a function of courage, stupidity, and KSP levels.
+6. **Peers** is the impact of collaboration (positive) and feuds (negative) on the profile/effectiveness of a crew member.
+7. **Mood** is the impact of the current productivity state of a crew member. Inspired kerbals are at +1, kerbals in a slump are at -1.
  
-Crew members of training level 0 may be retrained to another specialty. When this is the case, you will get two buttons to select a new career track.
+Crew members of training level 0 may be retrained to another specialty. When this is the case, you will get two buttons to select a new career track. If a crew member's profile is equal or higher than the current Program Manager, you will get a button to promote this crew member to this position.
 
 ## Impact on VAB|R&D
 Engineers and scientists get this section which shows the number of upgrade point equivalent that they are contributing to the KSC. 
@@ -21,4 +22,4 @@ Engineers and scientists get this section which shows the number of upgrade poin
 3. **Legacy** are points that reflect infrastructure or processes that will outlast their tenure at the KSC. 
 
 ## Activity
-The current activity performed by the selected crew member is selected from the collection of buttons in this section. If you want to reassign, you may click on a different task. This will also be recorded as a coerced task 
+The current activity performed by the selected crew member is selected from the collection of buttons in this section. If you want to reassign, you may click on a different task. This will also be recorded as a coerced task. Selecting a task is possible only under `nominal` or better control by the Program Manager.
