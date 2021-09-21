@@ -7,6 +7,7 @@
   * [[Personnel]]
   * [[Recruit]]
   * [[GM]]
+  * [[Story]]
 * [[Kerbals]]
   * [[Kerbal Duties]]
   * [[Skill System]]
