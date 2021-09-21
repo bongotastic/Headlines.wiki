@@ -1,5 +1,5 @@
 # Story
-<img src="https://github.com/bongotastic/Headlines/blob/program-manager/documentation/wiki/story.png" align= "right">
+<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/story.png" align= "right">
 
 ## Voluntary story elements
 These story elements are triggered by your simply to enhance the story. They trigger random processes that may be damaging, or not. 
