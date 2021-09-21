@@ -3,7 +3,7 @@
 <img src="https://github.com/bongotastic/Headlines/blob/program-manager//documentation/wiki/program.png" align= "right">
 
 1. The Staff assessment is an average of all staff effectiveness. 
-2. **Valuation** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This valuation is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
+2. **Credibility** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This valuation is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
 3. **Overvaluation**: The proportion of the program valuation that is hype. Hype is more volatile than reputation in proportion to overvaluation. _Intuition: a program that is mostly hype can fall quickly to lesser prestige._
 4. **Peak** compares the current level of valuation with respect the highest valuation achieved in a career. This is useful to see how decay affects the program.
 5. **Space craze** can be of one of three level: low, nominal, high. At high, decay is accelerated but hype builds naturally. At low, reputation decay is slower, but hype tends to decay as well. Nominally, one should expect high-reputation program to lose 1/2 of their reputation after one year of inactivity. 
