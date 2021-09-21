@@ -1,20 +1,19 @@
-## Dashboard
-<img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/program.png" align= "right">
+# Program
+## Program Dashboard
+<img src="https://github.com/bongotastic/Headlines/blob/program-manager//documentation/wiki/program.png" align= "right">
 
 1. The Staff assessment is an average of all staff effectiveness. 
 2. **Valuation** displays the sum of _actual_ reputation as recorded in KSP and program hype. This is how the world *sees* your program. This valuation is expressed qualitatively as an adjective, and quantitatively in perceived reputation points.
 3. **Overvaluation**: The proportion of the program valuation that is hype. Hype is more volatile than reputation in proportion to overvaluation. _Intuition: a program that is mostly hype can fall quickly to lesser prestige._
 4. **Peak** compares the current level of valuation with respect the highest valuation achieved in a career. This is useful to see how decay affects the program.
 5. **Space craze** can be of one of three level: low, nominal, high. At high, decay is accelerated but hype builds naturally. At low, reputation decay is slower, but hype tends to decay as well. Nominally, one should expect high-reputation program to lose 1/2 of their reputation after one year of inactivity. 
-6. **Score** is purely informational. It is the area under the KSP reputation curve expressed in reputation X time in years. 
 
-## Contracts 
-This section shows all active contracts and whether program hype has built up enough to fully reward the achievement. Fully hyped contract s are shown in green. Partially hyped (>50%) contract in yellow, and others in red. _Intuition: If no one cares about your upcoming achievement, it will make less an impact on your reputation. Instead, unused reputation converts to hype for future achievements._
+## Program Manager
+The program manager may either be a staffer present at the start of a career, or a crew member. Program managers have both a profile, like other crew members, and suitability. As the KSC becomes more complex (upgrades in the VAB, RnD, Mission control, Astronaut complex), it becomes increasingly difficult to manage your space program. 
 
-## Media relation
-Allows to invite the press for imminent reputation gain when program hype isn't sufficient to cover the expected reputation gains. To do so, program hype has to be 5% of valuation (or 1pt, whichever is largest). 
+Engineers tend to favour the VAB, Scientists do likewise for the R&D complex. Pilot have a greater effect on the VAB than engineers, but at the expense to R&D. Inspiring PM are ideal, scrappers are problematic. 
 
-Once triggered, a campaign is ongoing until the specified "Go Live" time. It is possible to cancel an event and lose much of the hype gained with the campaign, as well as losing a small amount of actual credibility. Cancelling is a better option than going live and failing to reach your stated objective.
+## Priorities
 
 ## Impact
 1. **Capital funding** the sum of all funds raised by pilots over this career.
