@@ -15,6 +15,7 @@ Making it to 20% reputation is required to get *** contracts. This means that in
   * SPEND more on the search to draw a better applicant pool.
   * TASK pilots to scouting travels to bring exceptional candidates as applicant. 
   * MAXIMIZE reputation to ensure that the applicant pool is aligned with your existing staff.
+  * MAINTAIN a crew of at least 2 of each roles: pilot, engineer, scientist. 
 * Program manager
   * REPLACE your PM with a high profile crew when the current PM's suitability gets low.
   * PRIORITIZE with your PM for greater effect.
