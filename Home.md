@@ -7,9 +7,9 @@ Video introduction: https://youtu.be/GQd-J_sdOq8
 3. This mod adds elements of gameplay: it probably shouldn't be used the first time unless you don't mind *more* complexity.
 
 ## The Gist
-1. You are also in a race for reputation. 
+1. You are also in a race for reputation. Reputation helps the program in return.
 2. You gain reputation by completing RP1 contracts, mainly. 
-3. However, the public and government **do not** care about your feats unless they are hyped-up ahead of time. 
+3. The public and government **do not** care about your feats unless they are hyped-up. Reputation rate works out to 1/2 otherwise.
 4. Pilots are your main assets in public relations.
 5. Higher reputation bring higher profile crew. 
 6. Higher profile crew have a bigger impact on your ability to build vehicles, research new tech.
