@@ -4,9 +4,21 @@ Video introduction: https://youtu.be/GQd-J_sdOq8
 ## Disclaimers
 1. Balance can only be refined with play. This mod needs your feedback.
 2. This mod may make things easier, or a lot harder. It is not fair. Life is not fair. The question is how you deal with it.
+3. This mod adds elements of gameplay: it probably shouldn't be used the first time unless you don't mind *more* complexity.
 
-## High concept
-This mod uses reputation as a mean to attract talents into the KSP roster. It also introduces more elements of storytelling, provide a deeper purpose to hire and retain kerbonauts, and provide a incentive to build up dramatic tension to obtain benefits. In Headlines, earning reputation depends on your management of program hype. Pilots are used as spokespersons: each crew member like likely doing more for your program on the KSC ground than while flying.
+## The Gist
+1. You are also in a race for reputation. 
+2. You gain reputation by completing RP1 contracts, mainly. 
+3. However, the public and government **do not** care about your feats unless they are hyped-up ahead of time. 
+4. Pilots are your main assets in public relations.
+5. Higher reputation bring higher profile crew. 
+6. Higher profile crew have a bigger impact on your ability to build vehicles, research new tech.
+
+You are on the hook to manage:
+1. Whether to go public or launch in secret. Balance risks and rewards. 
+2. Hire, fire crew members to suit your needs.
+3. Promote star crew to program manager. 
+4. Set high-level direction for the KSC through a program manager.
 
 ![https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/](https://images.indianexpress.com/2017/02/isro4.jpg)
 
