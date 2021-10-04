@@ -1,10 +1,15 @@
 # Headlines wiki
 Video introduction: https://youtu.be/GQd-J_sdOq8
 
+![https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/](https://images.indianexpress.com/2017/02/isro4.jpg) 
+
+Photo: [ISRO satellite launch: Proud moment for India, 104 satellites placed in orbit](https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/) 
+
+
 ## Disclaimers
 1. Balance can only be refined with play. This mod needs your feedback.
 2. This mod may make things easier, or a lot harder. It is not fair. Life is not fair. The question is how you deal with it.
-3. This mod adds elements of gameplay: it probably shouldn't be used the first time unless you don't mind *more* complexity.
+3. This mod adds elements of gameplay: it probably shouldn't be used the first time unless you enjoy *more* complexity.
 
 ## The Gist
 1. You are also in a race for reputation. Reputation helps the program in return.
@@ -17,12 +22,8 @@ Video introduction: https://youtu.be/GQd-J_sdOq8
 You are on the hook to manage:
 1. Whether to go public or launch in secret. Balance risks and rewards. 
 2. Hire, fire crew members to suit your needs.
-3. Promote star crew to program manager. 
-4. Set high-level direction for the KSC through a program manager.
-
-![https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/](https://images.indianexpress.com/2017/02/isro4.jpg)
-
-Photo: [ISRO satellite launch: Proud moment for India, 104 satellites placed in orbit](https://indianexpress.com/article/india/isro-satellite-rocket-launch-live-updates-video-cartostat-planet-4525639/)
+3. Promote high profile crew to program manager. 
+4. Set high-level directions for the KSC through a program manager.
 
 The mod aims to enrich the story while self-managing as much as possible. Players can, if their choose, override the process and try to get kerbals do do certain things. 
 
