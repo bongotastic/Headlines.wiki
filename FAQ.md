@@ -1,0 +1,2 @@
+## Do I need to start a new career to use this mod?
+No, although the mod is designed to be used from Day one to build your crew and their competencies along with the program. Crew from mature career should NOT start completely anew, depending on the current reputation. 
