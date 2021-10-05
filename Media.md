@@ -14,9 +14,10 @@ Once triggered, you can no longer back out of a particular contract, but you may
 
 <img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/media.campaign.png">
 
-## Live media event
-Once a media invitation goes live, any reputation earning less or equal to hype are fully rewarded without affecting hype. You may monitor the reputation pledged from this panel. If you dismiss the press before you meet this target, you will lose the shortcomings in reputation. Once that you are no longer expecting to earn reputation, you may safely dismiss the press to claim success (and 10 free hype).
+You may manually go live anytime between 90% of the campaign length up to 110% of it. Any launch taking place during this time automatically triggers the live event. The screenshot above is slightly different than the current version as it indicates either the earliest/latest start of the next Live event.
 
+## Live media event
+Once a media invitation goes live, you have up to 48h for any reputation earning less or equal to hype to be fully rewarded without affecting your hype. You may monitor the reputation pledged from this panel. If you dismiss the press before you meet this target, you will lose the shortcomings in reputation. Once that you are no longer expecting to earn reputation, you may safely dismiss the press to claim success (and 10 free hype).
 
 
 ## Secret achievements
