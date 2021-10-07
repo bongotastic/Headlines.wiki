@@ -1,2 +1,2 @@
-This mod is good to play and in rapide development. Expect regular CKAN updates. It requires Realistic Progression 1 (<https://github.com/KSP-RO/RP-0/wiki>)
+This mod is good to play and in rapid development. Expect regular CKAN updates. It requires Realistic Progression 1 (<https://github.com/KSP-RO/RP-0/wiki>)
 Video overview: https://youtu.be/GQd-J_sdOq8 
