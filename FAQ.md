@@ -3,6 +3,9 @@
 No, although the mod is designed to be used from Day one to build your crew and their competencies along with the program. Crew from mature career should NOT start completely anew, depending on the current reputation. 
 
 # Gameplay
+## Why are contracts shown in green, yellow, or red?
+This indicates visually whether you have the hype to reward these contract at this time. Green means fully rewarded, yellow indicates more than 50% rewarded, red is for less than 50%. 
+
 ## When should I run a live event? 
 1. You are pretty sure that you will complete the contract, or at least get enough rep to cover the pledge. 
 2. You expect many records to be broken with rep reward less than your hype.
