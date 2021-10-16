@@ -3,6 +3,8 @@
 ## Low profile 
 By default, your program is in `low profile` mode. This means that any achievements are done quietly and you control the timing of their releases. Your crew is less likely to be on media blitzes to benefit other KSC activities. You may select some of your accepted contract for the next media campaign leading to a live event (the + button in the contract list). You get to choose the length of the campaign in this panel. 
 
+The contracts that you have accepted are colour-coded. This indicates visually whether you have the hype to reward these contract at this time. Green means fully rewarded, yellow indicates more than 50% rewarded, red is for less than 50%. 
+
 <img src="https://github.com/bongotastic/Headlines/blob/master/documentation/wiki/media.lowprofile.png">
 
 ## Media Campaign
