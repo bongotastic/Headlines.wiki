@@ -1,13 +1,6 @@
-By definition, playing a game is making decision in the face of probabilities. *Headlines* generates crew and program manager decisions using hidden state random processes: if you gamble very tightly, you will NOT like this mod as trends are invisible to the player, the only think that you can see are evidence of the hidden processes every now and then.
-
-Above and beyond: 
-1. Give yourself margins as research and assembly rate fluctuate more and timing of media events matters.
-2. Accept that real life programs are often deal an unfair hand, and so will you if you play with this mod. Sometimes, the unfairness is definitely in your favour, however.
+By definition, playing a game is making decision in the face of probabilities. *Headlines* is about dealing with the lasting consequences of failures and glitches, as in a real program. 
 
 Your highest profile crew member will shape your career's progression. Although pilots do not contribute KSC acceleration, they help raise reputation more efficiently. This is an investment for later. 
-
-## New challenge for RP-1
-Making it to 20% reputation is required to get *** contracts. This means that in order to get FO/FSO, you must build up your program to 200 `Credibility`, or KSP reputation. Although not trivial to achieve, it requires reasonable gameplay.
 
 ## Player decisions
 * Hiring crew members
@@ -22,7 +15,7 @@ Making it to 20% reputation is required to get *** contracts. This means that in
     * CONSIDER prioritizing growth in early career as an investment.
 * Managing crew members
   * REASSIGN untrained crew to other specialties. 
-  * FLY your crew to increase their profiles. Each crewed flight also gets free reputation and hype equal to the sum of the effectiveness of all crew onboard.
+  * FLY your crew to increase their fame. Each crewed flight also gets free reputation and hype equal to the sum of the effectiveness of all crew onboard.
   * MONITOR high profile crew for discontent if they are much more effective than their peers. SEND them in study leave or assign them to flight missions. 
   * AVOID operational death as they will throw off the program, and maybe lose crew members to resignation.
   * AVOID putting inept crew members in charge of anything. They are dangerous. Send them on forced study leave instead.
@@ -32,9 +25,9 @@ Making it to 20% reputation is required to get *** contracts. This means that in
 * Reputation and Hype
   * MAXIMIZE hype to build reputation with media blitzes.
   * LAUNCH in broad daylight when possible as hype fluctuates with KSC's local time.
-  * INVITE the press if you believe that will be able to complete a contract in your next launch. If you fail, however, this wagered hype will come off your credibility.
-  * RUN media campaign to build hype for free to maximize reputation earnings during live events. Cost maxes out at 100 days, and the minimum lead time for the press is 24h.
+  * INVITE the press if: 
+    * You have enough hype for the highest rep reward contract you plan to complete within 4 days, but not enough to hype all contracts.
+    * And/or, you need to concentrate media appearances to build hype rapidly
+    * And, you are willing to lose the pledged reputation gain if something goes wrong.
   * HIRE charming pilots to optimize media blitzes. 
-  * Degradation over time
-    * USE your hype when it is high as it will degrade fast if it over-values your program. 
-    * LEVERAGE spikes in the space craze when possible. 
+  * RELEASE secret achievements when you have enough hype to match their reward. You may delegate to the PM to do it at the best possible time.
