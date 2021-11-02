@@ -3,7 +3,7 @@
 No, although the mod is designed to be used from Day one to build your crew and their competencies along with the program. Crew from mature career should NOT start completely anew, depending on the current reputation. 
 
 ## What difficulty level should I play?
-`Moderate` is a good level to play as cash scarcity makes your Headlines play more strategic. However, set the reward modifier to 100% to remain consistent with contract definitions. Plain `moderate` is certainly doable. 
+`Moderate` is a good level to play as cash scarcity makes your Headlines play more strategic. However, and no matter which difficulty level you select, set the reward modifier to 100% to remain consistent with contract definitions. 
 
 # Gameplay
 ## Why are contracts shown in green, yellow, or red?
