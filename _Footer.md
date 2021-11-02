@@ -1,2 +1,3 @@
 This mod is good to play and in rapid development. Expect regular CKAN updates. It requires Realistic Progression 1 (<https://github.com/KSP-RO/RP-0/wiki>)
-Video overview: https://youtu.be/GQd-J_sdOq8 
+
+Keep in touch with updates and discussion on the [KSP-RO Discord server](https://discord.gg/W57mMCrHW9), #headlines channel.
