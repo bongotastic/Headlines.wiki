@@ -5,7 +5,8 @@ Use pilots to hype your achievements before you complete contracts. Build a pool
 ### Managing crew
 * REASSIGN untrained crew to other specialties so that you have a balance of scientists and engineers. 
 * FLY your crew to increase their fame. Each crewed flight also gets free reputation and hype equal to the sum of the effectiveness of all crew 
-* HIRE to max out your Astronaut complex capacity. `Growth` priority for the Program Manager and `scout_talent` for pilots yields hiring vouchers that make hiring often free. 
+* HIRE to max out your Astronaut complex capacity. `Growth` priority for the Program Manager and `scout_talent` for pilots yields hiring vouchers that make hiring often free.
+* SPREAD fame around so your highest profile crew members don't start to think they are too good for your program. 
 * Hiring crew members
   * OPEN a search when you are looking to add 1+ crew member.
   * SPEND more on the search to draw a better applicant pool.
