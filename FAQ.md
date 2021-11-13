@@ -6,6 +6,9 @@ No, although the mod is designed to be used from Day one to build your crew and 
 `Moderate` is a good level to play as cash scarcity makes your Headlines play more strategic. However, and no matter which difficulty level you select, set the reward modifier to 100% to remain consistent with contract definitions. 
 
 # Gameplay
+## How do I get started?
+Try this [[Tutorial]] that is under construction.
+
 ## Why are contracts shown in green, yellow, or red?
 This indicates visually whether you have the hype to reward these contract at this time. Green means fully rewarded, yellow indicates more than 50% rewarded, red is for less than 50%. 
 
