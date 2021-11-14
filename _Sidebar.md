@@ -1,5 +1,6 @@
 [[Home]]
 * [[Gameplay]]
+  * [[Tutorial]]
 * [[FAQ]]
 * Interface
   * [[Program]]
