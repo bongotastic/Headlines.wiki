@@ -3,13 +3,13 @@ Just as if RP1 wasn't complex enough, you installed this mod and your eyes have 
 ## Step 1 - Understanding the goal
 With Headlines, you aim to attract and retain the highest profile crew to maximize KSC production. Played well, and with luck, famous crew members are worth a lot of funds in benefits. How to get there? 
 
-1. In order to get a 10 reputation reward, you must have 10 hype available. If you don't, you can gain at most what you have in hype and the overflow become your hype for the next time. 
+1. **In order to get a 10 reputation reward, you must have 10 hype available**. If you don't, you can gain at most what you have in hype and the overflow become your hype for the next time. 
 2. Pilots are your main asset to gain hype. They are much more effective when backed by a media campaign, but work most of the time to keep your program in the public eye by performing media appearances. You can't micromanage these media appearances, but get a lot more control over them during a media campaign. 
 3. As your program goes from a startup, to an underdog, and so on, the quality of applicants goes up. So, to get good crew, you must ensure that you don't waste reputation gains from contract by completing them when no one care about you. 
 4. Fame is a race, and stalling is the same as falling behind. The highest is your program's credibility, the fastest it fades over time. Pacing your progression helps in staying at the top. 
 
 ## Step 2 - What to make of your staff Program Manager (PM)? 
-Who is your program manager? Initially, this is not a crew member: they won't retire not get into fight with your crew. If you ever withdraw a crew member from being a program manager, you will reassign this staff PM to the role. 
+Who is your program manager? Initially, this is not a crew member: they won't retire nor get into fights with your crew. You can promote a crew member to this position only if they are better than the staff PM. If you ever withdraw a crew member from being a program manager, you will reassign this staff PM to the role. 
 
 * Scrapper: Expect dysfunctionality as the PM will sow discord. You may want to replace with a crew PM sooner than later.
 * Inspiring: A rare and valuable quality. If inspiring, you will find that your staff PM will last longer as a good solution for your program. 
@@ -31,7 +31,7 @@ Fame, like reputation and hype, decays over time.
 ## Step 4 - Go LIVE when it matters most.
 In the `Media` tab, add one contract to a media campaign by clicking on the `[+]` button beside this contract's title. This means that you are making a pledge to complete this contract in the next live event.
 
-If you are short of hype, set a campaign up you will see a spike in hype if it lasts long enough. Each pilot should have a media appearance, especially if the campaign is longer than 5 days. Much longer campaign will see an accelerated pace of media appearance. You will get a sense of what earnings based on the number and quality of pilots that you have. The UI will, however, let you know if you should expect a campaign to be long enough to fully hype a contract.
+If you are short of hype, set a campaign up and you will see a spike in hype. Each pilot should have a media appearance, especially if the campaign is longer than 5 days. Much longer campaigns will see an accelerated pace of media appearances. It all comes down to the number and quality of pilots working on media blitzes. The UI will let you know if you should expect a campaign to be long enough to fully hype a contract.
 
-Going live is especially powerful if you expect many records to be broken with reputation earning when the live event starts. This is because hype isn't used up during a live event and for smaller reputation gains, and thus each hype point can be used more than once.
+Going live is especially powerful if you expect many records to be broken when the live event starts. This is because hype isn't used up during a live event and for smaller reputation gains, and thus each hype point can be used more than once.
 
