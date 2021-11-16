@@ -11,11 +11,11 @@ With Headlines, you aim to attract and retain the highest profile crew to maximi
 ## Step 2 - What to make of your staff Program Manager (PM)? 
 Who is your program manager? Initially, this is not a crew member: they won't retire nor get into fights with your crew. You can promote a crew member to this position only if they are better than the staff PM. If you ever withdraw a crew member from being a program manager, you will reassign this staff PM to the role. 
 
-* Scrapper: Expect dysfunctionality as the PM will sow discord. You may want to replace with a crew PM sooner than later.
-* Inspiring: A rare and valuable quality. If inspiring, you will find that your staff PM will last longer as a good solution for your program. 
+* Scrapper: Expect dysfunctionality as the PM will sow discord. You may want to replace a scrappy staff PM with a crew PM soon.
+* Inspiring: A rare and valuable quality. Essentially, inspiring PMs have a higher effective profile when it comes to leadership tasks. 
 * Pilot: They are *very* pro-fast pace for launches. They will even slow down research to make assembly faster. They are, however, much better at dealing with the press. This matters a lot for a PM. 
 
-Once that you have a very famous crew member that you can spare, you definitely will want to replace the staff PM.
+Once that you have a very famous crew member that you can spare, you definitely will want to replace the staff PM. A legendary PM can inspire your crew to build powerful teams, and speed everything up in the KSC.
 
 At first, expect the PM to have an `underperforming` control over the program. This is normal. As they gain experience, they will more often get `Nominal` control. When this happens, you'll be able to micromanage crew members and have them prioritize to suit your strategy.
 
