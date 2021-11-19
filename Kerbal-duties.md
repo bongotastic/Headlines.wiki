@@ -9,18 +9,18 @@ Pilots are used as public figures for the space program. They are mainly respons
 * **Fundraise**: Run a capital campaign to offset the costs of a KSC upgrade or new tech unlocking.
 
 ## Scientists
-Scientists are much more likely to be leading R&D team at the KSC that to fly missing needing their expertise. Ignoring the scientists doesn't really penalize a program, but forgot a significant asset in accelerating research and development. 
+Scientists are much more likely to be leading R&D team at the KSC than to fly. Ignoring the scientists doesn't really penalize a program, but forgo a significant asset in accelerating research and development. 
 
-* **Media Blitz**: Be seen to explain why the coming achievements are a big deal and everyone should care. 
+* **Media Blitz**: Explain why the coming achievements are a big deal and everyone should care. 
 * **Mentor peer**: Attempt to bring a less skilled colleague up in effectiveness.
-* **Accelerate research**: Essentially, contribute bonus R&D points either while they are working, or as a legacy outliving their careers. 
-* **Bring visiting scholars**: Provide small use while you can allowance of science to leverage on outside experts.
+* **Accelerate research**: Contribute bonus R&D points either while they are working, or as a legacy outliving their careers. 
+* **Bring visiting scholars**: Outside experts makes the best of your incoming science, providing a 12-35% boost depending on the number of scholars.
 * **Study leave**: Attempt to increase their R&D skills by visiting colleagues in other program or academic institutions.
 
 ## Engineers
 Engineers are mainly leading teams in the VAB to assemble vehicles. Ignoring engineers does not incur penalty, but forgo significant boost in the ability to launch vehicles over time. 
 
-* **Media Blitz**: Be seen to explain why the coming achievements are a big deal and everyone should care. 
+* **Media Blitz**: Explain why the coming achievements are a big deal and everyone should care. 
 * **Mentor peer**: Attempt to bring a less skilled colleague up in effectiveness.
-* **Accelerate assembly**: Essentially, contribute bonus VAB points either while they are working, or as a legacy outliving their careers. 
+* **Accelerate assembly**: Contribute bonus VAB points either while they are working, or as a legacy outliving their careers. 
 * **Study leave**: Attempt to increase their VAB skills by visiting colleagues, reading BS books about agile management, etc.
