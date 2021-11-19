@@ -14,7 +14,7 @@ Scientists are much more likely to be leading R&D team at the KSC than to fly. I
 * **Media Blitz**: Explain why the coming achievements are a big deal and everyone should care. 
 * **Mentor peer**: Attempt to bring a less skilled colleague up in effectiveness.
 * **Accelerate research**: Contribute bonus R&D points either while they are working, or as a legacy outliving their careers. 
-* **Bring visiting scholars**: Outside experts makes the best of your incoming science, providing a 12-35% boost depending on the number of scholars.
+* **Bring visiting scholars**: Attempt to recruit outside experts makes the best of your incoming science, providing a 12-35% boost depending on the number of scholars.
 * **Study leave**: Attempt to increase their R&D skills by visiting colleagues in other program or academic institutions.
 
 ## Engineers
